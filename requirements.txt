@@ -1,0 +1,32 @@
+# ============================================================
+# Multimodal Churn Predictor — Requirements
+# BUDT 751 · Maryland Smith School of Business
+# ============================================================
+
+# Core ML / Deep Learning
+torch>=2.0.0
+torchvision
+transformers>=4.40.0
+datasets>=2.18.0
+scikit-learn>=1.3.0
+
+# Explainability
+shap>=0.44.0
+
+# LLM (Local — Zero API Cost)
+ollama>=0.1.8
+
+# Data
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization & Dashboard
+streamlit>=1.32.0
+plotly>=5.18.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.66.0
+joblib>=1.3.0
+scipy>=1.11.0
